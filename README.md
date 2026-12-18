@@ -1,10 +1,10 @@
-# 📊 Enterprise Retail Performance & Financial Analyst | Power BI Dashboard
+# 📊 Enterprise Retail Performance & Financial Analytics | Power BI Dashboard
 
-> A comprehensive, corporate-grade two-page Power BI dashboard built as part of the **NGI Data Internship** (Ongoing). This project delivers deep commercial insights, revenue tracking, financial analysis, and operational metrics for retail store performance.
+> A comprehensive, corporate-grade two-page Power BI dashboard delivering deep commercial insights, revenue tracking, financial analysis, and operational metrics for retail store performance.
 
 ## 🔗 Live Interactive Dashboard
 
-[View the Live Dashboard Here](https://app.powerbi.com/view?r=eyJrIjoiZjU0NDk4MjAtOGI0OC00Y2E0LTk1Y2YtY2RmNzBiM2VmYzIwIiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9)
+[View Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiZjU0NDk4MjAtOGI0OC00Y2E0LTk1Y2YtY2RmNzBiM2VmYzIwIiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9)
 
 ---
 
@@ -12,10 +12,10 @@
 
 This repository contains all necessary resources to run, review, and interact with the project:
 
-- 📊 **Interactive Power BI Report:** [`NGI InternShip.pbix`](./NGI%20InternShip.pbix) *(Download & open in Power BI Desktop for full interactivity)*
-- 📂 **Dataset:** [`data_detective_sales_training.csv`](./data_detective_sales_training.csv) *(Raw retail sales dataset)*
-- 💻 **SQL Analysis Script:** [`Data_Detective_NGI.sql`](./Data_Detective_NGI.sql) *(Complete SQL queries used for data extraction and analysis)*
-- 🖼️ **Executive Dashboards:** High-resolution preview screenshots included below.
+- 📊 **Interactive Power BI Report:** [`Retail Analytics.pbix`](Documentation/Retail%20Analytics.pbix) *(Download & open in Power BI Desktop for full interactivity)*
+- 📂 **Dataset:** [`data_detective_sales_training.csv`](Documentation/data_detective_sales_training.csv) *(Raw retail sales dataset)*
+- 💻 **SQL Analysis Script:** [`Data_Detective.sql`](SQL/Data_Detective.sql) *(Complete SQL queries used for data extraction and analysis)*
+- 🖼️ **Executive Dashboards:** High-resolution preview screenshots included in `Dashboard/` and displayed below.
 
 ---
 
@@ -32,7 +32,7 @@ Below are high-resolution snapshots of the interactive **Power BI** dashboard pa
 - **Focus:** Commercial performance, top-line revenue, and sales drivers.
 - **Key Metrics (KPI Cards):** `Total Revenue`, `Total Orders`, `Total Quantity`, `Total Costs`, and `Total Profit`.
 
-![NGI Internship Overview](./NGI-Retail-Sales-Dashboard.png)
+![Retail Sales Overview](Dashboard/Retail-Sales-Dashboard.png)
 
 ---
 
@@ -40,7 +40,7 @@ Below are high-resolution snapshots of the interactive **Power BI** dashboard pa
 - **Focus:** Financial health, operational insights, returns, and cost analysis.
 - **Key Metrics (KPI Cards):** `Total Returned`, `Return Rate %`, `Profit Margin %`, and `Total Discounts`.
 
-![NGI Internship Financial Analyst](./NGI-Retail-Profitability-Dashboard.png)
+![Retail Profitability Financial Analyst](Dashboard/Retail-Profitability-Dashboard.png)
 
 ---
 
@@ -110,10 +110,10 @@ As part of the analysis, the retail dataset was thoroughly explored using SQL an
 
 ## 🛠️ Tools & Technologies Used
 - **Microsoft Power BI Desktop:** Data modeling, custom visual formatting, and visual storytelling.
-- **SQL Server / BigQuery:** Database querying and exploratory data analysis (refer to [`Data_Detective_NGI.sql`](./Data_Detective_NGI.sql)).
+- **SQL Server / BigQuery:** Database querying and exploratory data analysis (refer to [`Data_Detective.sql`](SQL/Data_Detective.sql)).
 - **DAX (Data Analysis Expressions):** Implemented advanced financial metrics and calculated columns.
 - **Power Query:** Data cleaning, transformation, and shaping.
 - **Git & GitHub:** Version control, project structure, and professional documentation.
 
 ---
-*Developed by **Yahia Farag** as part of the **NGI Data Internship**.*
+*Developed by **Yahia Farag**.*
